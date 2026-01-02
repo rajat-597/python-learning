@@ -1,0 +1,2 @@
+Python file handling demo
+Learning is fun!
